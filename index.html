@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>فورل · Furl — مطعم ومشاوٍ على الفحم · عمّان</title>
+<meta name="description" content="فورل (Furl) — مطبخ معاصر على الفحم في قلب عمّان. أطباق تُشوى ببطء ومكوّنات طازجة كل يوم. نار هادئة، نكهة صريحة." />
+<meta name="theme-color" content="#17110E" />
+
+<meta property="og:type" content="restaurant" />
+<meta property="og:title" content="فورل · Furl — مطعم ومشاوٍ على الفحم" />
+<meta property="og:description" content="مطبخ معاصر على الفحم في قلب عمّان. نار هادئة، نكهة صريحة." />
+<meta property="og:locale" content="ar_JO" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<a class="skip-link" href="#menu">تخطَّ إلى القائمة</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a href="#top" class="brand" aria-label="فورل — الصفحة الرئيسية">
+      <span class="brand-mark">Furl</span>
+      <span class="brand-ar">فورل</span>
+    </a>
+
+    <nav class="nav" aria-label="التنقّل الرئيسي">
+      <a href="#about">عن فورل</a>
+      <a href="#menu">القائمة</a>
+      <a href="#signatures">أطباقنا</a>
+      <a href="#visit">الزيارة</a>
+    </nav>
+
+    <a href="https://maps.google.com/?cid=13920795756216677419&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA" class="btn btn-sm header-cta" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true" class="pin"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
+      <span>الاتجاهات</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="فتح القائمة">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <nav class="mobile-nav" id="mobileNav" aria-label="التنقّل للجوال" hidden>
+    <a href="#about">عن فورل</a>
+    <a href="#menu">القائمة</a>
+    <a href="#signatures">أطباقنا</a>
+    <a href="#visit">الزيارة</a>
+    <a href="https://maps.google.com/?cid=13920795756216677419&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA" target="_blank" rel="noopener" class="mobile-nav-cta">الاتجاهات على الخريطة</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="ember" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+    <p class="eyebrow reveal">مطعم ومشاوٍ على الفحم · عمّان</p>
+
+    <h1 class="hero-title" id="hero-title">
+      <span class="hero-word reveal">Furl</span>
+      <span class="hero-ar reveal">فورل</span>
+    </h1>
+
+    <p class="hero-tag reveal">نارٌ هادئة، نكهةٌ صريحة.</p>
+    <p class="hero-sub reveal">مطبخٌ معاصر على الفحم في قلب عمّان — أطباقٌ تُشوى ببطء على الجمر، ومكوّناتٌ طازجة تُختار كل صباح.</p>
+
+    <div class="hero-cta reveal">
+      <a href="#menu" class="btn">استكشف القائمة</a>
+      <a href="https://maps.google.com/?cid=13920795756216677419&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA" class="btn btn-ghost" target="_blank" rel="noopener">الاتجاهات على الخريطة</a>
+    </div>
+  </div>
+
+  <div class="hero-strip reveal" aria-hidden="true">
+    <span>على الجمر</span><i>◆</i><span>طازج يوميًا</span><i>◆</i><span>مطبخ مفتوح</span><i>◆</i><span>عمّان</span><i>◆</i><span>على الجمر</span><i>◆</i><span>طازج يوميًا</span><i>◆</i><span>مطبخ مفتوح</span><i>◆</i><span>عمّان</span>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section about" id="about" aria-labelledby="about-title">
+  <div class="wrap about-grid">
+    <div class="about-lead reveal">
+      <p class="idx">٠١ — عن فورل</p>
+      <h2 class="h2" id="about-title">نبدأ من الجمر،<br>ونترك النار تُنهي الحكاية.</h2>
+    </div>
+    <div class="about-body reveal">
+      <p>«فورل» ليست مجرد مائدة، بل طقسٌ حول النار. نشوي على الفحم ببطء حتى يذوب الدخان في اللقمة، ونُبقي التتبيلات بسيطة كي يبقى صوت المكوّن هو الأعلى.</p>
+      <p>مطبخنا مفتوح ومطبخنا صريح: خبزٌ يُخبز عند الطلب، خضارٌ موسمية من السوق، ولحومٌ ودجاجٌ يُنتقى بعناية. تجربةٌ عصرية بروحٍ عمّانية دافئة.</p>
+      <ul class="about-tags">
+        <li>فحمٌ حقيقي</li>
+        <li>طازجٌ كل يوم</li>
+        <li>أجواء دافئة</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENU ============ -->
+<section class="section menu" id="menu" aria-labelledby="menu-title">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="idx">٠٢ — القائمة</p>
+      <h2 class="h2" id="menu-title">من الجمر إلى المائدة</h2>
+      <p class="section-note">قائمةٌ مختصرة تتبدّل مع الموسم. الأصناف والأسعار هنا لأغراض العرض التوضيحي.</p>
+    </div>
+
+    <div class="menu-cats">
+
+      <div class="menu-cat reveal">
+        <h3 class="cat-title"><span class="cat-num">٠١</span> مقبّلات ومازة</h3>
+        <ul class="menu-list">
+          <li><span class="mi-name">حمّص فورل بزيت الفحم</span><span class="mi-dot" aria-hidden="true"></span><span class="mi-price">٣٫٥</span><span class="mi-desc">حمّصٌ حريري، زيت زيتون مدخّن، صنوبر محمّص.</span></li>
+          <li><span class="mi-name">بابا غنوج على الجمر</span><span class="mi-dot" aria-hidden="true"></span><span class="mi-price">٣٫٥</span><span class="mi-desc">باذنجان مشويّ على الفحم، رمّان، نعناع.</span></li>
+          <li><span class="mi-name">سلطة رُمّان وجوز</span><span class="mi-dot" aria-hidden="true"></span><span class="mi-price">٤٫٠</span><span class="mi-desc">خضار موسمية، دبس رمّان، جوز مُحمّص.</span></li>
+          <li><span class="mi-name">جبنة مشوية بالزعتر</span><span class="mi-dot" aria-hidden="true"></span><span class="mi-price">٤٫٥</span><span class="mi-desc">جبنة بلدية، زعتر أخضر، عسل.</span></li>
+        </ul>
+      </div>
+
+      <div class="menu-cat reveal">
+        <h3 class="cat-title"><span class="cat-num">٠٢</span> من الجمر · المشاوي</h3>
+        <ul class="menu-list">
+          <li><span class="mi-name">شيش طاووق الفحم</span><span class="mi-dot" aria-hidden="true"></span><span class="mi-price">٦٫٥</span><span class="mi-desc">دجاج مُتبّل بالليمون والثوم، مشويّ ببطء.</span></li>
+          <li><span class="mi-name">كباب فورل المدخّن</span><span class="mi-dot" aria-hidden="true"></span><span class="mi-price">٧٫٥</span><span class="mi-desc">لحم مفروم طازج، بقدونس، بهارات المطبخ.</span></li>
+          <li><span class="mi-name">ريش غنم على الجمر</span><span class="mi-dot" aria-hidden="true"></span><span class="mi-price">٩٫٠</span><span class="mi-desc">ريشٌ طريّ، إكليل الجبل، ملح الفحم.</span></li>
+          <li><span class="mi-name">خضار الموسم المشوية</span><span class="mi-dot" aria-hidden="true"></span><span class="mi-price">٤٫٥</span><span class="mi-desc">فطر، فليفلة، بصل حلو، زيت زيتون.</span></li>
+        </ul>
+      </div>
+
+      <div class="menu-cat reveal">
+        <h3 class="cat-title"><span class="cat-num">٠٣</span> أطباق رئيسية</h3>
+        <ul class="menu-list">
+          <li><span class="mi-name">صحن فورل المشكّل</span><span class="mi-dot" aria-hidden="true"></span><span class="mi-price">١٢٫٠</span><span class="mi-desc">تشكيلة مشاوٍ، أرز بالشعيرية، خبز الفرن.</span></li>
+          <li><span class="mi-name">مسخّن معاصر</span><span class="mi-dot" aria-hidden="true"></span><span class="mi-price">٨٫٥</span><span class="mi-desc">دجاج الفحم، بصل مكرمل، سمّاق، خبز طابون.</span></li>
+          <li><span class="mi-name">برغر الجمر</span><span class="mi-dot" aria-hidden="true"></span><span class="mi-price">٧٫٠</span><span class="mi-desc">لحمٌ مشويّ على الفحم، جبنة، صلصة البيت.</span></li>
+        </ul>
+      </div>
+
+      <div class="menu-cat reveal">
+        <h3 class="cat-title"><span class="cat-num">٠٤</span> حلويات ومشروبات</h3>
+        <ul class="menu-list">
+          <li><span class="mi-name">كنافة اللحظة</span><span class="mi-dot" aria-hidden="true"></span><span class="mi-price">٤٫٠</span><span class="mi-desc">تُحضّر عند الطلب، قطر خفيف، فستق.</span></li>
+          <li><span class="mi-name">مهلبية الورد</span><span class="mi-dot" aria-hidden="true"></span><span class="mi-price">٣٫٠</span><span class="mi-desc">ماء ورد، فستق مجروش.</span></li>
+          <li><span class="mi-name">ليموناضة بالنعناع</span><span class="mi-dot" aria-hidden="true"></span><span class="mi-price">٢٫٥</span><span class="mi-desc">ليمون طازج، نعناع بلدي.</span></li>
+          <li><span class="mi-name">قهوة عربية / شاي</span><span class="mi-dot" aria-hidden="true"></span><span class="mi-price">١٫٥</span><span class="mi-desc">هيل، أو شاي بالميرمية.</span></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ SIGNATURES / GALLERY ============ -->
+<section class="section signatures" id="signatures" aria-labelledby="sig-title">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="idx">٠٣ — أطباقنا المميّزة</p>
+      <h2 class="h2" id="sig-title">توقيع المطبخ</h2>
+      <p class="section-note">أربعة أطباقٍ نُعرف بها. لكلٍّ منها قصّةٌ على الجمر.</p>
+    </div>
+
+    <div class="sig-grid">
+      <article class="sig-card sig-a reveal">
+        <span class="sig-kicker">التوقيع</span>
+        <h3 class="sig-name">كباب فورل المدخّن</h3>
+        <p class="sig-desc">لحمٌ طازجٌ يُشوى فوق جمرٍ حيّ حتى يلتقط طبقةً من الدخان الحلو.</p>
+        <span class="sig-tag">على الجمر</span>
+      </article>
+
+      <article class="sig-card sig-b reveal">
+        <span class="sig-kicker">الأكثر طلبًا</span>
+        <h3 class="sig-name">شيش طاووق الفحم</h3>
+        <p class="sig-desc">دجاجٌ متبّلٌ بالليمون والثوم، طريٌّ من الداخل، مُقرمشٌ عند الحواف.</p>
+        <span class="sig-tag">دجاج</span>
+      </article>
+
+      <article class="sig-card sig-c reveal">
+        <span class="sig-kicker">من المطبخ المفتوح</span>
+        <h3 class="sig-name">حمّص فورل بزيت الفحم</h3>
+        <p class="sig-desc">قوامٌ حريري وزيتٌ مدخّن — البداية المثالية لأيّ مائدة.</p>
+        <span class="sig-tag">مازة</span>
+      </article>
+
+      <article class="sig-card sig-d reveal">
+        <span class="sig-kicker">حلوى اللحظة</span>
+        <h3 class="sig-name">كنافة اللحظة</h3>
+        <p class="sig-desc">تُحضّر أمامك، دافئةٌ ومقرمشة، بقطرٍ خفيفٍ ورشّة فستق.</p>
+        <span class="sig-tag">حلويات</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT: HOURS + MAP ============ -->
+<section class="section visit" id="visit" aria-labelledby="visit-title">
+  <div class="wrap visit-grid">
+    <div class="visit-info reveal">
+      <p class="idx">٠٤ — الزيارة</p>
+      <h2 class="h2" id="visit-title">تجدنا في عمّان</h2>
+
+      <div class="visit-block">
+        <h3 class="visit-h">أوقات العمل</h3>
+        <p class="visit-hours">مفتوحٌ يوميًا</p>
+        <p class="visit-sub">نفتح أبوابنا كل يوم من الظهيرة حتى منتصف الليل. للمناسبات والحجوزات الكبيرة، تواصلوا معنا عبر بطاقة الموقع على خرائط Google.</p>
+      </div>
+
+      <div class="visit-block">
+        <h3 class="visit-h">العنوان</h3>
+        <p class="visit-addr">WVPF+57J، عمّان، الأردن</p>
+      </div>
+
+      <a href="https://maps.google.com/?cid=13920795756216677419&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA" class="btn btn-block" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="pin"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
+        الاتجاهات على الخريطة
+      </a>
+      <p class="visit-note">لا يوجد رقم هاتف معلن حاليًا — أسهل طريقة للوصول أو التواصل هي عبر بطاقة الموقع على خرائط Google.</p>
+    </div>
+
+    <div class="visit-map reveal">
+      <iframe
+        title="موقع فورل على خرائط Google"
+        src="https://maps.google.com/maps?q=31.9354618,35.873131&z=17&hl=ar&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT / CTA ============ -->
+<section class="section contact" id="contact" aria-labelledby="contact-title">
+  <div class="wrap contact-inner reveal">
+    <span class="contact-mark">Furl</span>
+    <h2 class="h2" id="contact-title">مائدةٌ تنتظر ضوءها.</h2>
+    <p class="contact-sub">مرّوا علينا هذا المساء — نُشعل الجمر، وأنتم تُكملون الحكاية.</p>
+    <a href="https://maps.google.com/?cid=13920795756216677419&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA" class="btn btn-lg" target="_blank" rel="noopener">خذني إلى فورل</a>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark">Furl</span>
+      <span class="footer-ar">فورل · مطعم ومشاوٍ · عمّان</span>
+    </div>
+    <p class="footer-credit">Demo by ARO Solutions</p>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
